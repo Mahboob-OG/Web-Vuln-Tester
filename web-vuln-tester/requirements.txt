@@ -1,5 +1,0 @@
-Flask==3.0.3
-requests==2.31.0
-beautifulsoup4==4.12.2
-urllib3==1.26.16
-reportlab==4.4.4
